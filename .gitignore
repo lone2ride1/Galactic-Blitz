@@ -1,0 +1,45 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+sortingenv/
+myenv/
+space/
+venv/
+.env/
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and debug
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Model or AI-related experiments
+gemini code/
+notebooks/
+*.ipynb_checkpoints
+
+# Sample data or screenshots
+sample/
+Zsample/
+
+# Compiled / distribution
+build/
+dist/
+*.egg-info/
+
+# files
+main2.py
+main3.py
+main4.py
+main41.py
+sample.py
